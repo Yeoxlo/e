@@ -1,0 +1,30 @@
+Projet 1 — Reconnaissance des émotions faciales par CNN
+Contexte & Problématique
+La reconnaissance automatique des émotions à partir d'images faciales est un domaine actif à
+l'intersection de la vision par ordinateur et de l'affective computing. Ce projet consiste à maîtriser
+les méthodes CNN existantes, à les analyser et à proposer une approche originale.
+Tâches à réaliser
+1. Mettre en place un environnement de travail partagé sur Google Drive + Google Colab.
+2. Rédiger un état de l'art : recenser les méthodes existantes (DeepFace, FER+, AffectNet
+baselines), en faire une synthèse comparative.
+3. Sélectionner une méthode de l'état de l'art, analyser son architecture en détail et
+reproduire ses résultats principaux sur un jeu de données public (FER2013, AffectNet).
+4. Concevoir et implémenter une méthode originale (variante d'architecture, augmentation
+des données, loss adaptée) en s'inspirant de l'état de l'art.
+5. Comparer les résultats obtenus avec ceux de la littérature à l'aide de métriques
+standard (accuracy, F1-score, matrice de confusion).
+6. Analyser les erreurs commises et proposer des pistes d'amélioration.
+7. Rédiger un rapport scientifique et préparer la soutenance.
+Références scientifiques
+• Li, S. & Deng, W. (2022) — Deep Facial Expression Recognition: A Survey. IEEE Trans.
+Affect. Comput. → https://doi.org/10.1109/TAFFC.2020.2981446
+• Wang, K. et al. (2020) — Suppressing Uncertainties for Large-Scale Facial Expression
+Recognition. CVPR 2020. → https://arxiv.org/abs/2002.10392
+• Mollahosseini, A. et al. (2019) — AffectNet: A Database for Facial Expression, Valence,
+and Arousal Computing. IEEE Trans. Affect. Comput. →
+https://doi.org/10.1109/TAFFC.2017.2740923
+Ressources
+• Données : FER2013 (Kaggle), AffectNet, RAF-DB
+• Outils : Google Colab, PyTorch / TensorFlow, torchvision
+• Liens utiles : https://www.kaggle.com | https://colab.research.google.com
+write code de deep learing qui suitble avec this project code compet correcte professionnel .. avec petit de commentaires 
